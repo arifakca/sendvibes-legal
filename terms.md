@@ -1,17 +1,16 @@
 # Send Vibes Terms of Use
 
-
-_Last updated: 28 November 2026_
+_Last updated: 29 November 2026_
 
 These terms are an agreement between you and **Arif Akca**, an individual developer based in Istanbul, Türkiye ("we", "us"), about using the Send Vibes app. By creating an account you agree to them. Our [Privacy Policy](privacy-policy.md) explains how we handle your data.
 
 ## Who can use Send Vibes
 
-You must be at least 13, and old enough to agree to these terms where you live. If you are under 18, a parent or guardian should review these terms with you. One person, one account, and the details you give us (such as your birthday and phone number) must be true.
+You must be at least 13, and old enough to agree to these terms where you live. If you are under 18, a parent or guardian should review these terms with you. One person, one account, and the details you give us (such as your name, email and phone number) must be true. By creating an account, you confirm you are at least 13.
 
 ## Your account
 
-Keep access to your email and phone to yourself. You are responsible for what is sent from your account. Tell us at the3350@gmail.com if you think someone else is using it.
+Keep your password, and access to your email and phone, to yourself. You are responsible for what is sent from your account. Tell us at the3350@gmail.com if you think someone else is using it.
 
 ## What you send
 

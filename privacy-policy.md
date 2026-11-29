@@ -1,7 +1,6 @@
 # Send Vibes Privacy Policy
 
-
-_Last updated: 28 November 2026_
+_Last updated: 29 November 2026_
 
 Send Vibes is a private app for sending gift boxes of photos, clips, GIFs, voice notes and links to friends you have both accepted. This policy explains what personal data the app collects, why, who else handles it, how long it is kept, and the rights you have.
 
@@ -15,9 +14,9 @@ Contact for anything in this policy: **the3350@gmail.com**
 
 | Data | Why we use it | Legal basis |
 | --- | --- | --- |
-| Email address | To create your account and sign you in with an emailed link | Performing our contract with you |
-| Phone number | Verified by SMS at sign-up, so friends who already have your number can find you. Never shown to other people | Performing our contract |
-| Birthday | To confirm you are at least 13. Never shown to other people | Performing our contract; legal obligation |
+| Email address | To create your account, sign you in, confirm the address with an emailed code and help you reset your password | Performing our contract with you |
+| Password | To sign you in. We store it only in scrambled (hashed) form and can't read it | Performing our contract |
+| Phone number (optional) | Only if you add it in Settings. Verified by SMS, so friends who already have your number can find you and so you can reset your password by text. Never shown to other people | Performing our contract |
 | Display name | Shown to your Vibers and to people you exchange requests with | Performing our contract |
 | Profile photo (optional) | Shown to your Vibers and to people you exchange requests with | Performing our contract |
 | Vibers, requests and blocks | To run your friend list and keep you safe | Performing our contract; legitimate interest in safety |
@@ -49,7 +48,7 @@ The app uses your camera, microphone and photo library only when you choose to t
 We use these service providers to run the app. They process data on our behalf, or, where noted, receive it directly from your phone when you use their feature.
 
 - **Supabase** hosts the database, sign-in and file storage (servers in Frankfurt, Germany, in the European Union).
-- **Twilio** (Twilio Inc., USA), through its Verify service, sends the sign-up verification text. It receives your phone number and the code.
+- **Twilio** (Twilio Inc., USA), through its Verify service, sends the texts that verify your phone number and reset your password. It receives your phone number and the code.
 - **Expo** (650 Industries, Inc., USA) relays push notifications, which are then delivered by **Google Firebase Cloud Messaging** (Android) or **Apple Push Notification service** (iPhone).
 - **GIPHY** (USA). If you use GIF search, your phone sends GIPHY the words you type and loads GIFs from GIPHY, and the app tells GIPHY when a GIF is shown, picked or sent, as GIPHY requires. When a friend unpacks a GIF you sent from GIPHY, their phone loads it from GIPHY. GIPHY handles this data under its own privacy policy (giphy.com/privacy). We do not send GIPHY your name, email or phone number.
 - **Websites you link to.** When you add a link to a box, your phone fetches that page directly to show its title and picture, and recipients' phones load that picture too.
@@ -60,7 +59,7 @@ We may also disclose data when the law requires it, for example to answer a vali
 
 ## How long we keep data
 
-- **Your account data** (email, phone number, birthday, name, photo, Vibers, requests, blocks, settings) is kept until you delete your account.
+- **Your account data** (email, password, phone number, name, photo, Vibers, requests, blocks, settings) is kept until you delete your account.
 - **Old profile photos** are removed from storage within about a day after you change or remove your photo.
 - **Boxes you receive** stay until you delete your account, unless you turn on **Delete after 30 days** in Settings. Then your copy is removed 30 days after it arrives.
 - **Boxes you send** stay until you delete your account.
@@ -72,7 +71,7 @@ We may also disclose data when the law requires it, for example to answer a vali
 
 ## Deleting your account
 
-In the app, open **Settings → Delete account**. This permanently deletes your profile, email, phone number, birthday, photo, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
+In the app, open **Settings → Delete account**. This permanently deletes your profile, email, password, phone number, photo, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
 
 ## Your rights
 
@@ -84,7 +83,7 @@ Wherever you live, you can ask us to tell you what data we hold about you, give 
 
 ## Children
 
-Send Vibes is for people aged 13 and over, and the app asks for your birthday at sign-up. If you are under 18, please use Send Vibes with your parent or guardian's knowledge. If you believe a child under 13 has an account, email the3350@gmail.com and we will delete it.
+Send Vibes is for people aged 13 and over. When you create an account, you confirm that you are at least 13. If you are under 18, please use Send Vibes with your parent or guardian's knowledge. If you believe a child under 13 has an account, email the3350@gmail.com and we will delete it.
 
 ## Security
 
