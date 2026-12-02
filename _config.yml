@@ -1,4 +1,5 @@
-# Jekyll skips dot-folders unless they're listed, and iOS needs
-# /.well-known/apple-app-site-association for invite links to open the app.
+# Jekyll skips dot-folders unless they're listed, and the phones need
+# /.well-known/apple-app-site-association (iOS) and /.well-known/assetlinks.json
+# (Android) for invite links to open the app.
 include:
   - .well-known
