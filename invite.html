@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Be my Viber on Send Vibes</title>
+<meta name="description" content="You're invited to be a Viber on Send Vibes. Open the invite in the app to add your friend.">
+<meta property="og:title" content="Be my Viber on Send Vibes 🎁">
+<meta property="og:description" content="Tap to open the invite in Send Vibes and add your friend.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Send Vibes">
+<meta name="theme-color" content="#12061F">
+<meta name="apple-itunes-app" content="app-id=6840565237">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px 16px; color: #fff;
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background:
+      radial-gradient(120% 60% at 100% 0%, rgba(193, 60, 255, 0.38), transparent 60%),
+      radial-gradient(100% 50% at 0% 100%, rgba(255, 79, 216, 0.18), transparent 60%),
+      linear-gradient(170deg, #2C0F4A, #1E0B33 45%, #12061F);
+  }
+  main { width: 100%; max-width: 440px; text-align: center; }
+  .box { font-size: 88px; line-height: 1; filter: drop-shadow(0 10px 30px rgba(255, 79, 216, 0.55)); }
+  h1 { font-size: 32px; line-height: 1.15; margin: 18px 0 8px; letter-spacing: -0.5px; }
+  p { color: rgba(240, 228, 255, 0.78); margin: 0 0 22px; }
+  .card { background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 24px; padding: 22px; }
+  .open {
+    display: block; width: 100%; padding: 17px 20px; border-radius: 999px; border: 0; cursor: pointer;
+    color: #fff; font: inherit; font-weight: 700; font-size: 19px; text-decoration: none;
+    background: linear-gradient(90deg, #FF4FD8, #C13CFF, #7C3AED); box-shadow: 0 8px 22px rgba(255, 79, 216, 0.45);
+  }
+  .stores { display: flex; gap: 10px; margin-top: 14px; }
+  .store {
+    flex: 1; padding: 12px 10px; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600; font-size: 15px;
+    background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.16);
+  }
+  .code { margin-top: 20px; font-size: 14px; color: rgba(240, 228, 255, 0.6); }
+  .code button {
+    margin-top: 8px; width: 100%; padding: 10px 12px; border-radius: 14px; border: 1px dashed rgba(255, 255, 255, 0.25);
+    background: rgba(0, 0, 0, 0.25); color: #fff; font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; cursor: pointer; word-break: break-all;
+  }
+  .missing { display: none; }
+  footer { margin-top: 26px; font-size: 13px; color: rgba(240, 228, 255, 0.5); }
+  footer a { color: #FF4FD8; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="box" aria-hidden="true">🎁</div>
+  <h1 id="title">You’re invited to be a Viber</h1>
+  <p id="lead">Your friend wants to send you little boxes of photos, GIFs, voice clips and songs on Send Vibes.</p>
+  <div class="card">
+    <a class="open" id="open" href="sendvibes://">Open in Send Vibes</a>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/send-vibes-sup-box/id6840565237">App Store</a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.arifakca.sendvibes">Google Play</a>
+    </div>
+    <div class="code" id="codeBox">
+      Don’t have the app yet? Install it, then open this link again, or paste this code in Vibers → Add with a code:
+      <button type="button" id="code" aria-label="Copy invite code"></button>
+    </div>
+  </div>
+  <footer><a href="/">Send Vibes</a> · <a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a></footer>
+</main>
+<script>
+(function () {
+  var uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+  var viber = (new URLSearchParams(location.search).get('viber') || '').trim().toLowerCase();
+  var open = document.getElementById('open');
+  var codeButton = document.getElementById('code');
+  if (!uuid.test(viber)) {
+    document.getElementById('title').textContent = 'This invite link is incomplete';
+    document.getElementById('lead').textContent = 'Ask your friend to share their invite again, or get Send Vibes below.';
+    document.getElementById('codeBox').className = 'code missing';
+    open.href = 'sendvibes://';
+    return;
+  }
+  var app = 'sendvibes://invite?viber=' + viber;
+  var android = /Android/i.test(navigator.userAgent);
+  var play = 'https://play.google.com/store/apps/details?id=com.arifakca.sendvibes';
+  // Android opens the app through an intent, and goes to Google Play when it isn't installed.
+  open.href = android
+    ? 'intent://invite?viber=' + viber + '#Intent;scheme=sendvibes;package=com.arifakca.sendvibes;S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
+    : app;
+  codeButton.textContent = viber;
+  codeButton.addEventListener('click', function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(viber).then(function () { codeButton.textContent = 'Copied ✓'; setTimeout(function () { codeButton.textContent = viber; }, 1500); });
+  });
+  // Try the app right away on phones; the page stays as a fallback.
+  if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) setTimeout(function () { location.href = open.href; }, 300);
+})();
+</script>
+</body>
+</html>
