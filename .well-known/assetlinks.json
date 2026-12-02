@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.arifakca.sendvibes",
+      "sha256_cert_fingerprints": [
+        "17:42:06:B1:18:12:2B:95:6D:16:BA:51:0A:0E:3E:9B:E0:31:6B:B4:B4:0C:DC:82:3D:2A:44:63:01:86:C8:B2"
+      ]
+    }
+  }
+]
