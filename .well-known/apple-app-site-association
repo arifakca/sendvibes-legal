@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["K29GU595QM.com.arifakca.sendvibes"],
+        "components": [
+          { "/": "/invite", "?": { "viber": "?*" }, "comment": "Viber invite links open in the app" }
+        ],
+        "appID": "K29GU595QM.com.arifakca.sendvibes",
+        "paths": ["/invite"]
+      }
+    ]
+  }
+}
