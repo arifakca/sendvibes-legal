@@ -1,0 +1,4 @@
+# Jekyll skips dot-folders unless they're listed, and iOS needs
+# /.well-known/apple-app-site-association for invite links to open the app.
+include:
+  - .well-known
