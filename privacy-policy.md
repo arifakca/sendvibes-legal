@@ -1,6 +1,6 @@
 # Send Vibes Privacy Policy
 
-_Last updated: 3 December 2026_
+_Last updated: 4 December 2026_
 
 Send Vibes is a private app for sending gift boxes of photos, clips, GIFs, voice notes and links to friends you have both accepted. This policy explains what personal data the app collects, why, who else handles it, how long it is kept, and the rights you have.
 
@@ -22,6 +22,7 @@ Contact for anything in this policy: **the3350@gmail.com**
 | Vibers, requests and blocks | To run your friend list and keep you safe | Performing our contract; legitimate interest in safety |
 | Boxes you send: photos, videos, GIFs, voice clips, links, notes and tags | To deliver them to the Vibers you choose | Performing our contract |
 | Surprise boxes: what you pack (photos, note, tags, voice note, GIF and link previews) and your first name | To make the AI creation, through our AI provider fal.ai, which also turns a voice note into words. If you turn on **Let the people in my photo talk**, your first photo and the AI voice-over are also used to make a short video of the people in it speaking | Your consent, asked in the app before your first Surprise box. You can withdraw it in **Settings → Surprise boxes** |
+| **About you**: your birthday, and if you choose, what you're into, your music, your sense of humour and the looks you love | So the Surprise boxes you send and receive fit you: your age, your tastes and a birthday surprise on the day. When a Surprise box you send or receive is made, the AI gets your age and tastes, never your birthday itself. Only you can see your answers; change them in **Settings → About you** | Your consent when you answer (the tastes are optional). Your birthday also confirms you are 13 or older |
 | The AI creation, its title and words, and how it was made (style, tone, which AI models, cost) | To deliver the creation, make your next Surprise boxes different, and keep our AI costs and safety in check | Performing our contract; legitimate interest in a safe, affordable service |
 | When you turned Surprise boxes on or off, and how many you have sent | To respect your choice and apply the daily limit | Performing our contract; legitimate interest in keeping a record of your choice |
 | Whether and when a box was unpacked | So the sender can see it arrived | Performing our contract |
@@ -59,7 +60,7 @@ We use these service providers to run the app. They process data on our behalf, 
 - **Twilio** (Twilio Inc., USA), through its Verify service, sends the texts that verify your phone number and reset your password. It receives your phone number and the code.
 - **Expo** (650 Industries, Inc., USA) relays push notifications, which are then delivered by **Google Firebase Cloud Messaging** (Android) or **Apple Push Notification service** (iPhone).
 - **GIPHY** (USA). If you use GIF search, your phone sends GIPHY the words you type and loads GIFs from GIPHY, and the app tells GIPHY when a GIF is shown, picked or sent, as GIPHY requires. When a friend unpacks a GIF you sent from GIPHY, their phone loads it from GIPHY. GIPHY handles this data under its own privacy policy (giphy.com/privacy). We do not send GIPHY your name, email or phone number.
-- **fal.ai** (Features & Labels Inc., USA) runs the AI models that make Surprise boxes. Only if you send a Surprise box, it receives what you packed (photos through short-lived private links, plus your note, tags, voice note and GIF and link previews) and your first name, and returns the creation. Some of these models are provided to fal.ai by other AI companies, such as Google, which process the request for fal.ai. We ask fal.ai not to keep our requests in its history and to delete the files it makes within an hour; we keep the creation in our own storage.
+- **fal.ai** (Features & Labels Inc., USA) runs the AI models that make Surprise boxes. Only if you send a Surprise box, it receives what you packed (photos through short-lived private links, plus your note, tags, voice note and GIF and link previews) and your first name, and returns the creation. It also receives the age and tastes from **About you** of the sender and the receivers (never a birthday). Some of these models are provided to fal.ai by other AI companies, such as OpenAI, Anthropic, Google, ByteDance, ElevenLabs and MiniMax, which process the request for fal.ai. We ask fal.ai not to keep our requests in its history and to delete the files it makes within an hour; we keep the creation in our own storage.
 - **Websites you link to.** When you add a link to a box, your phone fetches that page directly to show its title and picture, and recipients' phones load that picture too.
 
 All of these providers are outside Türkiye. Your account data and boxes are stored in the European Union, and the other providers (Twilio, Expo, Google, Apple, GIPHY and fal.ai) are mainly in the United States. Where data is transferred abroad, we rely on the safeguards the law allows, such as the standard contracts these providers offer, which for transfers from Türkiye are the standard contracts under Article 9 of KVKK. You can ask us for details of these safeguards.
@@ -81,7 +82,7 @@ We may also disclose data when the law requires it, for example to answer a vali
 
 ## Deleting your account
 
-In the app, open **Settings → Delete account**. This permanently deletes your profile, email, password, phone number, photo, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
+In the app, open **Settings → Delete account**. This permanently deletes your profile, email, password, phone number, photo, your About you answers, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
 
 ## Your rights
 
