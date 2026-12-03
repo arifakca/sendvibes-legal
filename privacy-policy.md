@@ -1,6 +1,6 @@
 # Send Vibes Privacy Policy
 
-_Last updated: 29 November 2026_
+_Last updated: 3 December 2026_
 
 Send Vibes is a private app for sending gift boxes of photos, clips, GIFs, voice notes and links to friends you have both accepted. This policy explains what personal data the app collects, why, who else handles it, how long it is kept, and the rights you have.
 
@@ -21,6 +21,9 @@ Contact for anything in this policy: **the3350@gmail.com**
 | Profile photo (optional) | Shown to your Vibers and to people you exchange requests with | Performing our contract |
 | Vibers, requests and blocks | To run your friend list and keep you safe | Performing our contract; legitimate interest in safety |
 | Boxes you send: photos, videos, GIFs, voice clips, links, notes and tags | To deliver them to the Vibers you choose | Performing our contract |
+| Surprise boxes: what you pack (photos, note, tags, voice note, GIF and link previews) and your first name | To make the AI creation, through our AI provider fal.ai, which also turns a voice note into words | Your consent, asked in the app before your first Surprise box. You can withdraw it in **Settings → Surprise boxes** |
+| The AI creation, its title and words, and how it was made (style, tone, which AI models, cost) | To deliver the creation, make your next Surprise boxes different, and keep our AI costs and safety in check | Performing our contract; legitimate interest in a safe, affordable service |
+| When you turned Surprise boxes on or off, and how many you have sent | To respect your choice and apply the daily limit | Performing our contract; legitimate interest in keeping a record of your choice |
 | Whether and when a box was unpacked | So the sender can see it arrived | Performing our contract |
 | Settings (auto-delete, save to photos) | To apply your choices | Performing our contract |
 | Push notification token | To tell you about new boxes and requests, if you allow notifications | Your consent, which you can withdraw in your phone's settings |
@@ -42,6 +45,11 @@ The app uses your camera, microphone and photo library only when you choose to t
 - We do not sell your data or use it for advertising.
 - We do not track you across other apps or websites.
 - We do not look at the contents of your boxes, except a box a recipient reports to us.
+- We do not use your boxes to train AI models.
+
+### Automatic checks and AI
+
+Before any box is sent, the app and our servers check its note, tags and link titles against a list of blocked words. If one matches, the box is not sent, so you can change it. In a Surprise box, the words of a voice note are checked the same way. The AI that makes a Surprise box can also decline to mix it, and the picture models have their own safety checks. If that happens, your Vibers get your originals instead. None of these checks has any other effect on you or your account. If you think a check got it wrong, email us and a person will look at it.
 
 ## Who else handles your data
 
@@ -51,9 +59,10 @@ We use these service providers to run the app. They process data on our behalf, 
 - **Twilio** (Twilio Inc., USA), through its Verify service, sends the texts that verify your phone number and reset your password. It receives your phone number and the code.
 - **Expo** (650 Industries, Inc., USA) relays push notifications, which are then delivered by **Google Firebase Cloud Messaging** (Android) or **Apple Push Notification service** (iPhone).
 - **GIPHY** (USA). If you use GIF search, your phone sends GIPHY the words you type and loads GIFs from GIPHY, and the app tells GIPHY when a GIF is shown, picked or sent, as GIPHY requires. When a friend unpacks a GIF you sent from GIPHY, their phone loads it from GIPHY. GIPHY handles this data under its own privacy policy (giphy.com/privacy). We do not send GIPHY your name, email or phone number.
+- **fal.ai** (Features & Labels Inc., USA) runs the AI models that make Surprise boxes. Only if you send a Surprise box, it receives what you packed (photos through short-lived private links, plus your note, tags, voice note and GIF and link previews) and your first name, and returns the creation. Some of these models are provided to fal.ai by other AI companies, such as Google, which process the request for fal.ai. We ask fal.ai not to keep our requests in its history and to delete the files it makes within an hour; we keep the creation in our own storage.
 - **Websites you link to.** When you add a link to a box, your phone fetches that page directly to show its title and picture, and recipients' phones load that picture too.
 
-All of these providers are outside Türkiye. Your account data and boxes are stored in the European Union, and the other providers (Twilio, Expo, Google, Apple and GIPHY) are mainly in the United States. Where data is transferred abroad, we rely on the safeguards the law allows, such as the standard contracts these providers offer, which for transfers from Türkiye are the standard contracts under Article 9 of KVKK. You can ask us for details of these safeguards.
+All of these providers are outside Türkiye. Your account data and boxes are stored in the European Union, and the other providers (Twilio, Expo, Google, Apple, GIPHY and fal.ai) are mainly in the United States. Where data is transferred abroad, we rely on the safeguards the law allows, such as the standard contracts these providers offer, which for transfers from Türkiye are the standard contracts under Article 9 of KVKK. You can ask us for details of these safeguards.
 
 We may also disclose data when the law requires it, for example to answer a valid request from a court or the authorities, or to report illegal content involving children.
 
@@ -63,6 +72,7 @@ We may also disclose data when the law requires it, for example to answer a vali
 - **Old profile photos** are removed from storage within about a day after you change or remove your photo.
 - **Boxes you receive** stay until you delete your account, unless you turn on **Delete after 30 days** in Settings. Then your copy is removed 30 days after it arrives.
 - **Boxes you send** stay until you delete your account.
+- **AI creations** are stored with their box and deleted with it. We ask fal.ai to keep what you packed only as long as it needs to make the creation, as described above.
 - **Media files** for boxes that no one can open any more are removed from storage by a daily cleanup job.
 - **Unanswered vibe requests** close after 30 days, and closed requests are deleted after 90 days.
 - **Error reports** are deleted after 90 days.
