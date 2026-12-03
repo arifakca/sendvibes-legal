@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your 3D figure · Send Vibes</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#12061F">
+<!-- The Send Vibes app opens this page with a short-lived link to a Surprise
+     box's 3D figure after the # (so the link never reaches this server). It
+     shows the figure to spin with a finger and, on phones that can, places it
+     in the room through the camera (Scene Viewer on Android, AR Quick Look on
+     iPhone, which model-viewer feeds by turning the GLB into USDZ). -->
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; display: flex; flex-direction: column; color: #fff;
+    font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background:
+      radial-gradient(120% 60% at 100% 0%, rgba(193, 60, 255, 0.38), transparent 60%),
+      radial-gradient(100% 50% at 0% 100%, rgba(255, 79, 216, 0.18), transparent 60%),
+      linear-gradient(170deg, #2C0F4A, #1E0B33 45%, #12061F);
+  }
+  header { padding: max(18px, env(safe-area-inset-top)) 16px 0; text-align: center; }
+  h1 { font-size: 24px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.3px; }
+  p { color: rgba(240, 228, 255, 0.78); margin: 0; font-size: 15px; }
+  model-viewer { flex: 1; width: 100%; min-height: 320px; --poster-color: transparent; }
+  .ar {
+    position: absolute; left: 50%; bottom: max(24px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+    padding: 15px 26px; border-radius: 999px; border: 0; cursor: pointer; white-space: nowrap;
+    color: #fff; font: inherit; font-weight: 700; font-size: 17px;
+    background: linear-gradient(90deg, #FF4FD8, #C13CFF, #7C3AED); box-shadow: 0 8px 22px rgba(255, 79, 216, 0.45);
+  }
+  .note { padding: 0 16px max(24px, env(safe-area-inset-bottom)); text-align: center; }
+  .problem { margin: auto; padding: 24px 16px; text-align: center; max-width: 440px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Your 3D figure ✨</h1>
+  <p>Drag to spin it. Pinch to zoom.</p>
+</header>
+<main id="stage" style="flex: 1; display: flex; flex-direction: column; position: relative;"></main>
+<script>
+  // Only figures stored by Send Vibes (Supabase Storage links) are shown.
+  const params = new URLSearchParams(location.hash.slice(1));
+  const src = params.get('src') || '';
+  const title = (params.get('title') || '').slice(0, 60);
+  const stage = document.getElementById('stage');
+  let link = null;
+  try { link = new URL(src); } catch (e) { link = null; }
+  if (title) document.getElementById('title').textContent = title + ' ✨';
+  if (!link || link.protocol !== 'https:' || !link.hostname.endsWith('.supabase.co')) {
+    stage.innerHTML = '<div class="problem"><p>This figure link has expired. Open the box again in Send Vibes to see it.</p></div>';
+  } else {
+    const viewer = document.createElement('model-viewer');
+    viewer.setAttribute('src', link.href);
+    viewer.setAttribute('alt', title ? '3D figure: ' + title : 'A 3D figure from a Send Vibes Surprise box');
+    for (const name of ['camera-controls', 'auto-rotate', 'ar', 'shadow-intensity']) viewer.setAttribute(name, name === 'shadow-intensity' ? '1' : '');
+    viewer.setAttribute('ar-modes', 'webxr scene-viewer quick-look');
+    viewer.setAttribute('ar-scale', 'auto');
+    viewer.setAttribute('touch-action', 'pan-y');
+    const button = document.createElement('button');
+    button.className = 'ar';
+    button.slot = 'ar-button';
+    button.textContent = 'See it in your room';
+    viewer.appendChild(button);
+    viewer.addEventListener('error', () => {
+      stage.innerHTML = '<div class="problem"><p>The figure couldn’t load. The link may have expired: open the box again in Send Vibes.</p></div>';
+    });
+    stage.appendChild(viewer);
+  }
+</script>
+</body>
+</html>

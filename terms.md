@@ -1,6 +1,6 @@
 # Send Vibes Terms of Use
 
-_Last updated: 29 November 2026_
+_Last updated: 3 December 2026_
 
 These terms are an agreement between you and **Arif Akca**, an individual developer based in Istanbul, Türkiye ("we", "us"), about using the Send Vibes app. By creating an account you agree to them. Our [Privacy Policy](privacy-policy.md) explains how we handle your data.
 
@@ -16,16 +16,35 @@ Keep your password, and access to your email and phone, to yourself. You are res
 
 You own what you put in a box and in your profile. You give us a limited permission to store it, copy it as needed to deliver it, and show it to the people you choose, only to run Send Vibes. This permission ends when the content is deleted, except for copies other people saved to their own phones.
 
+You are responsible for everything you put in a box, including a Surprise box.
+
+## Content guidelines
+
 Only send things you have the right to share. Do not send or post anything that:
 
 - is illegal, or shows or promotes sexual content involving minors (we report this to the authorities);
 - harasses, threatens, bullies or attacks anyone for who they are;
+- is hateful, or promotes violence, self-harm or terrorism;
 - is sexual or violent content sent to someone who did not want it;
-- shares someone's private information or images without their consent;
+- shares someone's private information or images without their consent, or pretends to be someone else;
 - is spam, malware or a scam;
 - infringes someone else's copyright, trademark or other rights.
 
+In a Surprise box, also do not pack anything meant to make the AI create content like this, and only pack photos of other people if they are happy for them to be remixed. Only turn on **Let the people in my photo talk** if everyone in the photo has agreed to be shown speaking words made by AI.
+
+Before a box is sent, the app and our servers check its note, tags, link titles and, in a Surprise box, the words of a voice note against a list of blocked words. If one matches, the box is not sent and the app says so, so you can change it.
+
 Do not try to get into other people's accounts or boxes, interfere with the app or its servers, or collect other users' data.
+
+## Surprise boxes and AI
+
+A Surprise box is remixed by AI: instead of your things as you packed them, your Vibers first see a new creation, such as a picture or a short story card, made from what you packed, with your originals behind it. You do not see the creation before they do. Before your first Surprise box, the app asks you to turn this on, and you can turn it off again in **Settings → Surprise boxes**.
+
+To make the creation, we send what you packed to our AI provider, fal.ai, as our [Privacy Policy](privacy-policy.md) explains. You give us permission to do that, and to store the creation with your box and show it to the people you sent it to.
+
+The creation is made automatically, so it can be unexpected, inaccurate or not to your taste, and it is labelled as made with AI. Your Vibers can save it for their own personal use and report it if something is wrong. If a box can't be mixed, for example because the AI declines it, a safety check flags the result or our daily AI limit is reached, it is delivered with your originals only. If a voice note in a Surprise box contains a blocked word, the box is not delivered and the app tells you.
+
+How many Surprise boxes you can send is shown in the app. Right now, everyone can send one a day. We may change these limits, and will show the new ones in the app.
 
 ## Safety tools
 
@@ -49,7 +68,7 @@ Send Vibes is free and provided "as is". We work to keep it running and your box
 
 ## Liability
 
-To the extent the law allows, we are not liable for indirect or consequential losses, or for content other people send you. Nothing in these terms limits liability for intent or gross negligence, or rights you have under consumer protection law that cannot be waived, including Turkish Law No. 6502 on Consumer Protection and the laws of the country where you live.
+To the extent the law allows, we are not liable for indirect or consequential losses, for content other people send you, or for what an AI creation shows, beyond removing it when it is reported. Nothing in these terms limits liability for intent or gross negligence, or rights you have under consumer protection law that cannot be waived, including Turkish Law No. 6502 on Consumer Protection and the laws of the country where you live.
 
 ## Changes
 
