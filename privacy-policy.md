@@ -38,7 +38,7 @@ If you tap **Find friends**, the app reads phone numbers and email addresses fro
 
 ### Camera, microphone and photos
 
-The app uses your camera, microphone and photo library only when you choose to take or pick something for a box or your profile photo, or to record a voice clip. Some Surprise boxes open when you blow on your phone, like blowing out candles: while those candles are showing, the app listens to how loud the microphone is to notice the blow. It does not keep, play back or send that sound, and you can tap the candles out instead. If you turn on **Save to my photos**, media from boxes you unpack is saved to your phone.
+The app uses your camera, microphone and photo library only when you choose to take or pick something for a box or your profile photo, or to record a voice clip. Some Surprise boxes open when you blow on your phone, like blowing out candles: while those candles are showing, the app listens to how loud the microphone is to notice the blow. It does not keep, play back or send that sound, and you can tap the candles out instead. When you open a Surprise box you can turn on **Record my reaction**: the front camera then films you for up to 15 seconds as the box opens. The video stays on your phone until you watch it and choose to send it to the person who sent the box (it then travels like any box you send), or delete it. You can also turn on the torch, which uses the camera only to blink the phone's light on the beat of the music; nothing is filmed. If you turn on **Save to my photos**, media from boxes you unpack is saved to your phone.
 
 ### What we do not do
 
