@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.arifakca.sendvibes",
       "sha256_cert_fingerprints": [
-        "17:42:06:B1:18:12:2B:95:6D:16:BA:51:0A:0E:3E:9B:E0:31:6B:B4:B4:0C:DC:82:3D:2A:44:63:01:86:C8:B2"
+        "17:42:06:B1:18:12:2B:95:6D:16:BA:51:0A:0E:3E:9B:E0:31:6B:B4:B4:0C:DC:82:3D:2A:44:63:01:86:C8:B2",
+        "59:C8:F8:63:7F:1E:75:A1:F8:37:0E:53:E0:FA:9D:AC:D0:83:76:4D:DE:DD:F4:1B:59:23:DD:23:E1:11:AB:F2"
       ]
     }
   }
