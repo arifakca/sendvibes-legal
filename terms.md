@@ -30,7 +30,7 @@ Only send things you have the right to share. Do not send or post anything that:
 - is spam, malware or a scam;
 - infringes someone else's copyright, trademark or other rights.
 
-In a Surprise box, also do not pack anything meant to make the AI create content like this, and only pack photos of other people if they are happy for them to be remixed.
+In a Surprise box, also do not pack anything meant to make the AI create content like this, and only pack photos of other people if they are happy for them to be remixed. Only turn on **Let the people in my photo talk** if everyone in the photo has agreed to be shown speaking words made by AI.
 
 Before a box is sent, the app and our servers check its note, tags, link titles and, in a Surprise box, the words of a voice note against a list of blocked words. If one matches, the box is not sent and the app says so, so you can change it.
 
