@@ -38,7 +38,7 @@ If you tap **Find friends**, the app reads phone numbers and email addresses fro
 
 ### Camera, microphone and photos
 
-The app uses your camera, microphone and photo library only when you choose to take or pick something for a box or your profile photo, or to record a voice clip. If you turn on **Save to my photos**, media from boxes you unpack is saved to your phone.
+The app uses your camera, microphone and photo library only when you choose to take or pick something for a box or your profile photo, or to record a voice clip. Some Surprise boxes open when you blow on your phone, like blowing out candles: while those candles are showing, the app listens to how loud the microphone is to notice the blow. It does not keep, play back or send that sound, and you can tap the candles out instead. If you turn on **Save to my photos**, media from boxes you unpack is saved to your phone.
 
 ### What we do not do
 
