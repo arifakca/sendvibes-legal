@@ -1,6 +1,6 @@
 # Send Vibes Privacy Policy
 
-_Last updated: 4 December 2026_
+_Last updated: 8 December 2026_
 
 Send Vibes is a private app for sending gift boxes of photos, clips, GIFs, voice notes and links to friends you have both accepted. This policy explains what personal data the app collects, why, who else handles it, how long it is kept, and the rights you have.
 
@@ -22,7 +22,8 @@ Contact for anything in this policy: **the3350@gmail.com**
 | Vibers, requests and blocks | To run your friend list and keep you safe | Performing our contract; legitimate interest in safety |
 | Boxes you send: photos, videos, GIFs, voice clips, links, notes and tags | To deliver them to the Vibers you choose | Performing our contract |
 | Surprise boxes: what you pack (photos, note, tags, voice note, GIF and link previews) and your first name | To make the AI creation, through our AI provider fal.ai, which also turns a voice note into words. If you turn on **Let the people in my photo talk**, your first photo and the AI voice-over are also used to make a short video of the people in it speaking | Your consent, asked in the app before your first Surprise box. You can withdraw it in **Settings → Surprise boxes** |
-| **About you**: your birthday, and if you choose, what you're into, your music, your sense of humour and the looks you love | So the Surprise boxes you send and receive fit you: your age, your tastes and a birthday surprise on the day. When a Surprise box you send or receive is made, the AI gets your age and tastes, never your birthday itself. Only you can see your answers; change them in **Settings → About you** | Your consent when you answer (the tastes are optional). Your birthday also confirms you are 13 or older |
+| **About you**: your birthday, and if you choose, your music (accounts made before 8 December 2026 may also have what you're into, your sense of humour and the looks you love) | So the Surprise boxes you send and receive fit you: your age, your music and a birthday surprise on the day. When a Surprise box you send or receive is made, the AI gets your age and tastes, never your birthday itself. Only you can see your answers; change them in **Settings → About you** | Your consent when you answer (music is optional). Your birthday also confirms you are 13 or older |
+| **Taste profile**: the picture cards you swipe right or left, what you do with Surprise boxes you receive (a heart, saving, sharing the video, a Remix back, a reaction, watching again, or closing it within a few seconds), the topics and music of Surprise boxes you send, and how you use the app (for example how quickly you open boxes, whether you watch them to the end or with sound, and the time of day you open them) | To make the Surprise boxes made for you look and feel like you. See **Your taste profile** below | Legitimate interest in boxes that suit you. You can object at any time with **Settings → Surprise boxes → Personalize my boxes** |
 | The AI creation, its title and words, and how it was made (style, tone, which AI models, cost) | To deliver the creation, make your next Surprise boxes different, and keep our AI costs and safety in check | Performing our contract; legitimate interest in a safe, affordable service |
 | When you turned Surprise boxes on or off, and how many you have sent | To respect your choice and apply the daily limit | Performing our contract; legitimate interest in keeping a record of your choice |
 | Whether and when a box was unpacked | So the sender can see it arrived | Performing our contract |
@@ -51,6 +52,10 @@ The app uses your camera, microphone and photo library only when you choose to t
 ### Automatic checks and AI
 
 Before any box is sent, the app and our servers check its note, tags and link titles against a list of blocked words. If one matches, the box is not sent, so you can change it. In a Surprise box, the words of a voice note are checked the same way. The AI that makes a Surprise box can also decline to mix it, and the picture models have their own safety checks. If that happens, your Vibers get your originals instead. None of these checks has any other effect on you or your account. If you think a check got it wrong, email us and a person will look at it.
+
+### Your taste profile
+
+When you sign up you can swipe through a few pictures to tell us what you like, and now and then the app shows you one or two more. We combine those answers with how you use the boxes you receive and the kinds of things you send, and with how you use the app (such as how quickly you open boxes or whether you watch them with sound), to build a taste profile that makes your Surprise boxes feel more like you. Your profile is private: other people never see it, and a sender never learns what you swiped or how you reacted, except that a heart you tap shows them you loved their box. The AI that makes a box only gets a few short style words, such as "likes neon colours" or "loves being the star", never your swipes, scores or actions. We never use your profile to guess sensitive things about you, such as your health, religion, politics, sexuality, ethnicity, relationships, where you are, or how you look. If you're under 18, your profile covers only styles. You can turn this off at any time with **Personalize my boxes** in Settings: we then stop learning, and your boxes ignore your profile. Deleting your account deletes it.
 
 ## Who else handles your data
 
@@ -82,7 +87,7 @@ We may also disclose data when the law requires it, for example to answer a vali
 
 ## Deleting your account
 
-In the app, open **Settings → Delete account**. This permanently deletes your profile, email, password, phone number, photo, your About you answers, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
+In the app, open **Settings → Delete account**. This permanently deletes your profile, email, password, phone number, photo, your About you answers, your taste profile, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
 
 ## Your rights
 
