@@ -11,5 +11,17 @@
         "59:C8:F8:63:7F:1E:75:A1:F8:37:0E:53:E0:FA:9D:AC:D0:83:76:4D:DE:DD:F4:1B:59:23:DD:23:E1:11:AB:F2"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.arifakca.sendvibes.dev",
+      "sha256_cert_fingerprints": [
+        "A6:8C:A0:67:3A:F4:DB:7F:81:B4:00:0D:5B:CD:A1:90:5B:F9:92:8B:22:5C:4D:FC:C6:44:56:A6:5F:67:59:39"
+      ]
+    }
   }
 ]
