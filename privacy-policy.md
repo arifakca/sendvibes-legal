@@ -1,6 +1,6 @@
 # Send Vibes Privacy Policy
 
-_Last updated: 8 December 2026_
+_Last updated: 30 December 2026_
 
 Send Vibes is a private app for sending gift boxes of photos, clips, GIFs, voice notes and links to friends you have both accepted. This policy explains what personal data the app collects, why, who else handles it, how long it is kept, and the rights you have.
 
@@ -26,6 +26,7 @@ Contact for anything in this policy: **the3350@gmail.com**
 | **Taste profile**: the picture cards you swipe right or left, what you do with Surprise boxes you receive (a heart, saving, sharing the video, a Remix back, a reaction, watching again, or closing it within a few seconds), the topics and music of Surprise boxes you send, and how you use the app (for example how quickly you open boxes, whether you watch them to the end or with sound, the time of day you open them, how long your notes are, how many different Vibers you send to, and how old the photos you pack are: the app reads only the date a photo was taken, never where) | To make the Surprise boxes made for you look and feel like you. See **Your taste profile** below | Legitimate interest in boxes that suit you. You can object at any time with **Settings → Surprise boxes → Personalize my boxes** |
 | The AI creation, its title and words, and how it was made (style, tone, which AI models, cost) | To deliver the creation, make your next Surprise boxes different, and keep our AI costs and safety in check | Performing our contract; legitimate interest in a safe, affordable service |
 | When you turned Surprise boxes on or off, and how many you have sent | To respect your choice and apply the daily limit | Performing our contract; legitimate interest in keeping a record of your choice |
+| Purchases: what you bought (a pack or premium), when, in which store, the store's transaction number, when a paid month ends, refunds, and how many Surprise boxes you have left. Never your card or bank details, which only Apple or Google see | To add the boxes you paid for, renew or end premium, and handle refunds | Performing our contract; legal obligation to keep records; legitimate interest in preventing misuse |
 | Whether and when a box was unpacked | So the sender can see it arrived | Performing our contract |
 | Settings (auto-delete, save to photos) | To apply your choices | Performing our contract |
 | Push notification token | To tell you about new boxes and requests, if you allow notifications | Your consent, which you can withdraw in your phone's settings |
@@ -67,6 +68,7 @@ We use these service providers to run the app. They process data on our behalf, 
 - **GIPHY** (USA). If you use GIF search, your phone sends GIPHY the words you type and loads GIFs from GIPHY, and the app tells GIPHY when a GIF is shown, picked or sent, as GIPHY requires. When a friend unpacks a GIF you sent from GIPHY, their phone loads it from GIPHY. GIPHY handles this data under its own privacy policy (giphy.com/privacy). We do not send GIPHY your name, email or phone number.
 - **fal.ai** (Features & Labels Inc., USA) runs the AI models that make Surprise boxes. Only if you send a Surprise box, it receives what you packed (photos through short-lived private links, plus your note, tags, voice note and GIF and link previews) and your first name, and returns the creation. It also receives the age and tastes from **About you** of the sender and the receivers (never a birthday). Some of these models are provided to fal.ai by other AI companies, such as OpenAI, Anthropic, Google, ByteDance, ElevenLabs and MiniMax, which process the request for fal.ai. We ask fal.ai not to keep our requests in its history and to delete the files it makes within an hour; we keep the creation in our own storage.
 - **Apple Music** (Apple Inc., USA). When you search for a song to add to a box, your phone sends Apple the words you type and your phone's country, and loads the songs, covers and 30-second previews from Apple. When a friend opens a song in a box, their phone looks up that song on Apple Music the same way and streams its preview. On iPhone, if you tap **Play the whole song**, the app asks for access to Apple Music, and Apple plays the whole song if you subscribe to Apple Music; Apple handles this under your Apple account and its own privacy policy (apple.com/legal/privacy). We do not send Apple your name, email or phone number, and we never see your Apple Music account or what you listen to.
+- **Apple** (App Store) and **Google** (Google Play) take the payment when you buy Surprise boxes. They handle your payment details under their own privacy policies. Your purchase carries a random account number from Send Vibes, so the boxes reach the right account; it doesn't contain your name, email or phone number. Apple and Google tell us what was bought, renewed or refunded.
 - **Websites you link to.** When you add a link to a box, your phone fetches that page directly to show its title and picture, and recipients' phones load that picture too.
 
 All of these providers are outside Türkiye. Your account data and boxes are stored in the European Union, and the other providers (Twilio, Expo, Google, Apple, GIPHY and fal.ai) are mainly in the United States. Where data is transferred abroad, we rely on the safeguards the law allows, such as the standard contracts these providers offer, which for transfers from Türkiye are the standard contracts under Article 9 of KVKK. You can ask us for details of these safeguards.
@@ -82,13 +84,14 @@ We may also disclose data when the law requires it, for example to answer a vali
 - **AI creations** are stored with their box and deleted with it. We ask fal.ai to keep what you packed only as long as it needs to make the creation, as described above.
 - **Media files** for boxes that no one can open any more are removed from storage by a daily cleanup job.
 - **Unanswered vibe requests** close after 30 days, and closed requests are deleted after 90 days.
+- **Purchases** are kept for as long as tax and consumer law asks for records. When you delete your account, they are kept without any link to you, so a purchase can't be used twice.
 - **Error reports** are deleted after 90 days.
 - **Reports** are kept as long as needed to deal with them and keep people safe, without your profile once you delete your account.
 - **Media saved to a phone** with **Save to my photos** stays on that phone. We cannot remove it.
 
 ## Deleting your account
 
-In the app, open **Settings → Delete account**. This permanently deletes your profile, email, password, phone number, photo, your About you answers, your taste profile, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
+In the app, open **Settings → Delete account**. This permanently deletes your profile, email, password, phone number, photo, your About you answers, your taste profile, Vibers, requests, blocks, push tokens, the boxes you sent (they also disappear from your friends' inboxes) and your copies of boxes you received. Media files are cleared from storage by the daily cleanup job. Surprise boxes you have left are lost. Deleting your account does not cancel premium: cancel it in your Apple account or in Google Play first. If you cannot open the app, see https://sendvibes.online/delete-account or email the3350@gmail.com.
 
 ## Your rights
 

@@ -1,6 +1,6 @@
 # Send Vibes Terms of Use
 
-_Last updated: 3 December 2026_
+_Last updated: 30 December 2026_
 
 These terms are an agreement between you and **Arif Akca**, an individual developer based in Istanbul, Türkiye ("we", "us"), about using the Send Vibes app. By creating an account you agree to them. Our [Privacy Policy](privacy-policy.md) explains how we handle your data.
 
@@ -44,7 +44,22 @@ To make the creation, we send what you packed to our AI provider, fal.ai, as our
 
 The creation is made automatically, so it can be unexpected, inaccurate or not to your taste, and it is labelled as made with AI. Your Vibers can save it for their own personal use and report it if something is wrong. If a box can't be mixed, for example because the AI declines it, a safety check flags the result or our daily AI limit is reached, it is delivered with your originals only. If a voice note in a Surprise box contains a blocked word, the box is not delivered and the app tells you.
 
-How many Surprise boxes you can send is shown in the app. Right now, everyone can send one a day. We may change these limits, and will show the new ones in the app.
+How many Surprise boxes you can send is shown in the app. Right now, everyone can send one a day for free. We may change the free limit, and will show the new one in the app.
+
+## Buying Surprise boxes
+
+You can buy more Surprise boxes in the app, where they are offered. Prices are shown in the app before you pay and may differ by country.
+
+- **Packs** add a number of Surprise boxes to your account once.
+- **Premium** is a monthly subscription that adds a number of Surprise boxes (20 right now) to your account each time a month is paid for. Boxes you don't use stay in your account and add up with the next months.
+
+**Bought boxes don't expire.** Your free box of the day is used first. Boxes from packs and from premium stay in your account until you use them, also after premium ends. If a Surprise box is delivered with your originals only because it could not be mixed, you get that box back.
+
+**Payment and renewal.** You pay through your Apple account or Google Play account, and we never see your card. Premium renews automatically every month at the price shown until you cancel. Cancel at least 24 hours before the next payment in your Apple account's subscriptions, or in the Play Store under **Payments and subscriptions**. Cancelling stops future payments; the month you paid for is yours. If we change the price or the number of boxes in a month, we tell you first, and a higher price applies to you only as Apple's or Google's rules allow.
+
+**Refunds.** Apple and Google handle refunds: ask at reportaproblem.apple.com for App Store purchases, or in Google Play for Android. If a payment is refunded, its unused boxes are removed from your account. Where the law gives you a right to withdraw from a purchase or to a refund, that right is not affected. By using a box right after buying it, you ask us to provide it straight away.
+
+**Your boxes are for your account.** They have no cash value and can't be sold or moved to another account. If you delete your account, the boxes left in it are lost, and premium keeps renewing until you cancel it with Apple or Google, so cancel it first. If we close Send Vibes, we will tell you in advance so you can use the boxes you bought. If you are under 18, ask a parent or guardian before you buy.
 
 ## Safety tools
 
@@ -64,7 +79,7 @@ You can delete your account at any time in **Settings → Delete account**. We m
 
 ## Disclaimers
 
-Send Vibes is free and provided "as is". We work to keep it running and your boxes safe, but we cannot promise it will always be available or free of errors, or that content will never be lost. Keep your own copies of anything important.
+Send Vibes is free to use, with optional purchases, and provided "as is". We work to keep it running and your boxes safe, but we cannot promise it will always be available or free of errors, or that content will never be lost. Keep your own copies of anything important.
 
 ## Liability
 
